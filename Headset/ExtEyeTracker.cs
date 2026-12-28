@@ -4,7 +4,7 @@ using Silk.NET.OpenXR;
 
 namespace Edrakon.Headsets;
 
-public class MetaEyeTracker : IDisposable
+public class ExtEyeTracker : IDisposable
 {
     public Action<object?, int>? Logger;
 
@@ -23,7 +23,7 @@ public class MetaEyeTracker : IDisposable
 
     private Posef lastGaze;
 
-    public MetaEyeTracker(XRInstance instance, XRSession session)
+    public ExtEyeTracker(XRInstance instance, XRSession session)
     {
         // if (!instance.SupportsEyeTracking())
         //     throw new NotSupportedException($"Eye tracking for this device isn't supported on the current OpenXR runtime.");
